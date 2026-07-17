@@ -160,7 +160,7 @@ Business Insights
 
 ## 👨‍💻 Author
 
-**Ravichandhiren**
+**Ravichandhiran**
 
 Computer Science and Engineering (CSE)
 
