@@ -66,10 +66,10 @@ The dataset contains the following fields:
 
 ## 📊 Dashboard Preview
 
-> Add your dashboard screenshot here.
+> <img width="1690" height="886" alt="image" src="https://github.com/user-attachments/assets/73d68962-60fc-4ce7-b1ad-0b5fe2555f62" />
+> <img width="1619" height="889" alt="image" src="https://github.com/user-attachments/assets/50ffdc1f-7711-4f3d-8909-b0866eb38c94" />
 
-```markdown
-![Dashboard](dashboard.png)
+
 ```
 
 ---
